@@ -1,0 +1,14 @@
+.venv
+.vscode
+
+output
+tools
+
+__pycache__
+test_*.py
+
+faster-whisper-medium
+dist
+build
+
+*.mp4

@@ -1,0 +1,3 @@
+pyinstaller==6.16.0
+PyQt6==6.9.1
+QDarkStyle==3.2.3
